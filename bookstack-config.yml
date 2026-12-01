@@ -249,8 +249,8 @@ books:
         link: "https://book.gambchamp.com/books/player-interface/page/reward-hub"
         confluence_id: "305790977"
         bookstack_id: 104
-      - name: "Campaign Pop-up"
-        link: "https://book.gambchamp.com/books/player-interface/page/campaign-pop-up"
+      - name: "Campaign Popup"
+        link: "https://book.gambchamp.com/books/player-interface/page/campaign-popup-bTW"
         confluence_id: "324894722"
         bookstack_id: 110
       - name: "Loyalty Program Page"
@@ -265,6 +265,12 @@ books:
         link: "https://book.gambchamp.com/books/player-interface/page/sidebar-menu"
         confluence_id: "346750990"
         bookstack_id: 121
+      - name: "Reward Popup (Bonus Batch)"
+        link: "https://book.gambchamp.com/books/player-interface/page/reward-popup-bonus-batch"
+        confluence_id: "388071639"
+        bookstack_id: 134
+      - name: "Campaign Popup"
+        link: "https://book.gambchamp.com/books/player-interface/page/campaign-popup"
   - name: "PostHog Integration"
     pages:
       - name: "Data in PostHog"
