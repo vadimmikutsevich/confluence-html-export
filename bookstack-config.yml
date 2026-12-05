@@ -63,6 +63,10 @@ books:
         link: "https://book.gambchamp.com/books/bonuses-and-promo/page/creating-and-editing-a-balance-logic-rule"
         confluence_id: "325550246"
         bookstack_id: 113
+      - name: "Viewing, Creating, and Editing a Welcome Bonus Campaign"
+        link: "https://book.gambchamp.com/books/bonuses-and-promo/page/viewing-creating-and-editing-a-welcome-bonus-campaign"
+        confluence_id: "394396158"
+        bookstack_id: 136
   - name: "Notification System"
     pages:
       - name: "Email Templates. BackOffice"
